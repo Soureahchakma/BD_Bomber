@@ -13,9 +13,8 @@ from api import BomberAPI
 load_dotenv()
 
 # ================ CONFIGURATION ================
-BOT_TOKEN = "8555780861:AAEwCwQV35xiw9eF8s_FCun4Fw40lYl6KcU"
-
-#BOT_TOKEN = os.getenv("BOT_TOKEN")
+#BOT_TOKEN = "8555780861:AAEwCwQV35xiw9eF8s_FCun4Fw40lYl6KcU"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 if not BOT_TOKEN:
     print("❌ BOT_TOKEN not found in environment variables!")
     sys.exit(1)
