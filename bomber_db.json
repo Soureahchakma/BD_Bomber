@@ -1,0 +1,47 @@
+{
+  "users": {
+    "1919672730": {
+      "attacks": 2,
+      "last_attack": "2026-05-16 11:26:22",
+      "referral_code": "XB2FF962",
+      "referred_by": "",
+      "referrals": 0,
+      "banned": false,
+      "total_sms": 900,
+      "join_date": "2026-05-16 11:01:36"
+    },
+    "7479467987": {
+      "attacks": 0,
+      "last_attack": "",
+      "referral_code": "XB3106A9",
+      "referred_by": "",
+      "referrals": 0,
+      "banned": false,
+      "total_sms": 0,
+      "join_date": "2026-05-16 11:24:23"
+    }
+  },
+  "banned_users": [],
+  "total_attacks": 2,
+  "total_sms_sent": 900,
+  "attack_logs": [
+    {
+      "user_id": 1919672730,
+      "username": "Sadhan_chakma",
+      "name": "Sadhan Chakma",
+      "target": "01537310053",
+      "mode": "CUSTOM",
+      "loop": 10,
+      "time": "2026-05-16 11:25:00"
+    },
+    {
+      "user_id": 1919672730,
+      "username": "Sadhan_chakma",
+      "name": "Sadhan Chakma",
+      "target": "01537310053",
+      "mode": "HEAVY",
+      "loop": 5,
+      "time": "2026-05-16 11:26:16"
+    }
+  ]
+}
