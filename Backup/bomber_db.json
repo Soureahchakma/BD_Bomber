@@ -1,0 +1,148 @@
+{
+  "users": {
+    "1919672730": {
+      "attacks": 1,
+      "last_attack": "2026-05-15 23:43:27",
+      "referral_code": "XB2FF962",
+      "referred_by": "",
+      "referrals": 0,
+      "banned": false,
+      "total_sms": 16020,
+      "join_date": "2026-05-09 01:44:22"
+    },
+    "8401337714": {
+      "attacks": 7,
+      "last_attack": "2026-05-09 02:55:09",
+      "referral_code": "XBCF3D8C",
+      "referred_by": "",
+      "referrals": 0,
+      "banned": false,
+      "total_sms": 1980,
+      "join_date": "2026-05-09 02:19:29"
+    }
+  },
+  "banned_users": [
+    "73566"
+  ],
+  "total_attacks": 15,
+  "total_sms_sent": 18000,
+  "attack_logs": [
+    {
+      "user_id": 8401337714,
+      "username": "Daneshwr_ch",
+      "name": "Danseh",
+      "target": "01537310053",
+      "mode": "NORMAL",
+      "loop": 1,
+      "time": "2026-05-09 02:41:02"
+    },
+    {
+      "user_id": 1919672730,
+      "username": "Sadhan_chakma",
+      "name": "Sadhan Chakma",
+      "target": "01619601149",
+      "mode": "CUSTOM",
+      "loop": 100,
+      "time": "2026-05-09 02:43:05"
+    },
+    {
+      "user_id": 8401337714,
+      "username": "Daneshwr_ch",
+      "name": "Danseh",
+      "target": "01537310053",
+      "mode": "HEAVY",
+      "loop": 5,
+      "time": "2026-05-09 02:49:10"
+    },
+    {
+      "user_id": 1919672730,
+      "username": "Sadhan_chakma",
+      "name": "Sadhan Chakma",
+      "target": "01517310053",
+      "mode": "HEAVY",
+      "loop": 5,
+      "time": "2026-05-09 02:50:12"
+    },
+    {
+      "user_id": 1919672730,
+      "username": "Sadhan_chakma",
+      "name": "Sadhan Chakma",
+      "target": "01912345678",
+      "mode": "HEAVY",
+      "loop": 5,
+      "time": "2026-05-09 02:50:25"
+    },
+    {
+      "user_id": 1919672730,
+      "username": "Sadhan_chakma",
+      "name": "Sadhan Chakma",
+      "target": "01912345678",
+      "mode": "HEAVY",
+      "loop": 5,
+      "time": "2026-05-09 02:50:57"
+    },
+    {
+      "user_id": 8401337714,
+      "username": "Daneshwr_ch",
+      "name": "Danseh",
+      "target": "01912345678",
+      "mode": "EXTREME",
+      "loop": 10,
+      "time": "2026-05-09 02:54:04"
+    },
+    {
+      "user_id": 8401337714,
+      "username": "Daneshwr_ch",
+      "name": "Danseh",
+      "target": "01912345678",
+      "mode": "NORMAL",
+      "loop": 1,
+      "time": "2026-05-09 02:54:09"
+    },
+    {
+      "user_id": 8401337714,
+      "username": "Daneshwr_ch",
+      "name": "Danseh",
+      "target": "01912345678",
+      "mode": "HEAVY",
+      "loop": 5,
+      "time": "2026-05-09 02:54:14"
+    },
+    {
+      "user_id": 8401337714,
+      "username": "Daneshwr_ch",
+      "name": "Danseh",
+      "target": "01912345678",
+      "mode": "EXTREME",
+      "loop": 10,
+      "time": "2026-05-09 02:54:19"
+    },
+    {
+      "user_id": 8401337714,
+      "username": "Daneshwr_ch",
+      "name": "Danseh",
+      "target": "01912345678",
+      "mode": "NORMAL",
+      "loop": 1,
+      "time": "2026-05-09 02:54:22"
+    },
+    {
+      "user_id": 1919672730,
+      "username": "Sadhan_chakma",
+      "name": "Sadhan Chakma",
+      "target": "01537310053",
+      "mode": "CUSTOM",
+      "loop": 100,
+      "time": "2026-05-09 03:00:01"
+    },
+    {
+      "user_id": 1919672730,
+      "username": "Sadhan_chakma",
+      "name": "Sadhan Chakma",
+      "target": "01912345678",
+      "mode": "NORMAL",
+      "loop": 1,
+      "time": "2026-05-15 23:43:20"
+    }
+  ]
+}
