@@ -1,13 +1,13 @@
 {
   "users": {
     "1919672730": {
-      "attacks": 2,
+      "attacks": 200000,
       "last_attack": "2026-05-16 11:26:22",
       "referral_code": "XB2FF962",
       "referred_by": "",
       "referrals": 0,
       "banned": false,
-      "total_sms": 900,
+      "total_sms": 900000000000000,
       "join_date": "2026-05-16 11:01:36"
     },
     "7479467987": {
@@ -22,8 +22,8 @@
     }
   },
   "banned_users": [],
-  "total_attacks": 2,
-  "total_sms_sent": 900,
+  "total_attacks": 200000,
+  "total_sms_sent": 900000000000000,
   "attack_logs": [
     {
       "user_id": 1919672730,
