@@ -18,7 +18,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN")
 if not BOT_TOKEN:
     print("❌ BOT_TOKEN not found in environment variables!")
     sys.exit(1)
-ADMIN_IDS = [1919672730]
+ADMIN_IDS = [1919672730,8123992755]
 MAX_DAILY_ATTACKS = 10
 COOLDOWN_MINUTES = 1
 MAX_WORKERS = 60
