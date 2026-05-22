@@ -362,7 +362,7 @@ async def handle_broadcast(update: Update, context: ContextTypes.DEFAULT_TYPE, d
     if chat_id in awaiting_broadcast:
         del awaiting_broadcast[chat_id]
     
-    users = db.data["users"]
+    users = list(db.data["users"].keys())
     success_count = 0
     fail_count = 0
     
@@ -373,13 +373,39 @@ async def handle_broadcast(update: Update, context: ContextTypes.DEFAULT_TYPE, d
         parse_mode="HTML"
     )
     
-    for user_id in users:
-        try:
-            await update.message.copy(chat_id=int(user_id))
-            success_count += 1
-        except Exception:
-            fail_count += 1
-        await asyncio.sleep(0.0005)
+    # 🔥 একসাথে 100 জন করে পাঠানো হবে (সেকেন্ডে 1000+ ইউজার)
+    batch_size = 2500
+    
+    for i in range(0, len(users), batch_size):
+        batch = users[i:i+batch_size]
+        
+        # এক ব্যাচের সব ইউজারকে একসাথে পাঠানো
+        tasks = []
+        for user_id in batch:
+            try:
+                tasks.append(update.message.copy(chat_id=int(user_id)))
+            except:
+                fail_count += 1
+        
+        if tasks:
+            results = await asyncio.gather(*tasks, return_exceptions=True)
+            for result in results:
+                if isinstance(result, Exception):
+                    fail_count += 1
+                else:
+                    success_count += 1
+        
+        # প্রতি ব্যাচের পর স্ট্যাটাস আপডেট
+        await status_msg.edit_text(
+            f'{emoji("📤")} <b>Broadcasting...</b>\n\n'
+            f'{emoji("👥")} Progress: {min(i+batch_size, len(users))}/{len(users)}\n'
+            f'{emoji("✅")} Sent: {success_count}\n'
+            f'{emoji("❌")} Failed: {fail_count}',
+            parse_mode="HTML"
+        )
+        
+        # ছোট্ট বিরতি (টেলিগ্রাম লিমিট এড়াতে)
+        await asyncio.sleep(0.5)
     
     await status_msg.edit_text(
         f'{emoji("✅")} <b>Broadcast Completed!</b>\n\n'
