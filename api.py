@@ -5,7 +5,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 class BomberAPI:
-    def __init__(self, phone_number, loop_count=6, max_workers=50):
+    def __init__(self, phone_number, loop_count=4, max_workers=50):
         self.raw_number = str(phone_number).strip()
         self.clean = self._format_clean()
         self.plus_880 = self._format_plus_880()
