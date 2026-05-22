@@ -62,6 +62,7 @@ CUSTOM_EMOJI = {
     "💊": "6068985472980360298",
     "🔢": "6068680663446330552",
     "🤨": "6066400705827052816",
+    "😔": "6068784704734109670",
     "🏷": "6069076479042395698",
     "💗": "5389078268689265131",
     "🔧": "6068714447659080664",
@@ -378,7 +379,7 @@ async def handle_broadcast(update: Update, context: ContextTypes.DEFAULT_TYPE, d
             success_count += 1
         except Exception:
             fail_count += 1
-        await asyncio.sleep(0.05)
+        await asyncio.sleep(0.0005)
     
     await status_msg.edit_text(
         f'{emoji("✅")} <b>Broadcast Completed!</b>\n\n'
