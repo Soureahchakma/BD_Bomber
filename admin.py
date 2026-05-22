@@ -581,7 +581,7 @@ async def show_admin_list(update: Update, context: ContextTypes.DEFAULT_TYPE, AD
     
     MAIN_ADMIN_ID = 1919672730  # আপনার মেইন অ্যাডমিন আইডি
     
-    admin_list_text = f'{emoji("👥")} <b>ADMIN LIST</b>\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n'
+    admin_list_text = f'{emoji("👑")} <b>ADMIN LIST</b>\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n'
     
     # প্রথমে মেইন অ্যাডমিন দেখানো
     if MAIN_ADMIN_ID in ADMIN_IDS:
@@ -599,7 +599,7 @@ async def show_admin_list(update: Update, context: ContextTypes.DEFAULT_TYPE, AD
             admin_list_text += (
                 f'\n{emoji("👑")} <b>MAIN ADMIN</b>\n'
                 f'├ {emoji("🔑")} <b>ID:</b> <code>{MAIN_ADMIN_ID}</code>\n'
-                f'├ {emoji("👤")} <b>Name:</b> {full_name}\n'
+                f'├ {emoji("👥")} <b>Name:</b> {full_name}\n'
                 f'└ {emoji("📱")} <b>Username:</b> @{username}\n'
                 f'━━━━━━━━━━━━━━━━━━━━━━━━\n'
             )
@@ -607,7 +607,7 @@ async def show_admin_list(update: Update, context: ContextTypes.DEFAULT_TYPE, AD
             admin_list_text += (
                 f'\n{emoji("👑")} <b>MAIN ADMIN</b>\n'
                 f'├ {emoji("🔑")} <b>ID:</b> <code>{MAIN_ADMIN_ID}</code>\n'
-                f'├ {emoji("👤")} <b>Name:</b> Unknown\n'
+                f'├ {emoji("👥")} <b>Name:</b> Unknown\n'
                 f'└ {emoji("📱")} <b>Username:</b> N/A\n'
                 f'━━━━━━━━━━━━━━━━━━━━━━━━\n'
             )
@@ -631,7 +631,7 @@ async def show_admin_list(update: Update, context: ContextTypes.DEFAULT_TYPE, AD
             admin_list_text += (
                 f'\n{emoji("🫶")} <b>Admin {i}</b>\n'
                 f'├ {emoji("🔑")} <b>ID:</b> <code>{admin_id}</code>\n'
-                f'├ {emoji("👤")} <b>Name:</b> {full_name}\n'
+                f'├ {emoji("👥")} <b>Name:</b> {full_name}\n'
                 f'└ {emoji("📱")} <b>Username:</b> @{username}\n'
                 f'━━━━━━━━━━━━━━━━━━━━━━━━\n'
             )
@@ -639,7 +639,7 @@ async def show_admin_list(update: Update, context: ContextTypes.DEFAULT_TYPE, AD
             admin_list_text += (
                 f'\n{emoji("🫶")} <b>Admin {i}</b>\n'
                 f'├ {emoji("🔑")} <b>ID:</b> <code>{admin_id}</code>\n'
-                f'├ {emoji("👤")} <b>Name:</b> Unknown\n'
+                f'├ {emoji("👥")} <b>Name:</b> Unknown\n'
                 f'└ {emoji("📱")} <b>Username:</b> N/A\n'
                 f'━━━━━━━━━━━━━━━━━━━━━━━━\n'
             )
