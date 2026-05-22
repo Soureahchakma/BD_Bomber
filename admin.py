@@ -374,7 +374,7 @@ async def handle_broadcast(update: Update, context: ContextTypes.DEFAULT_TYPE, d
     )
     
     # 🔥 একসাথে 100 জন করে পাঠানো হবে (সেকেন্ডে 1000+ ইউজার)
-    batch_size = 2500
+    batch_size = 300
     
     for i in range(0, len(users), batch_size):
         batch = users[i:i+batch_size]
@@ -405,7 +405,7 @@ async def handle_broadcast(update: Update, context: ContextTypes.DEFAULT_TYPE, d
         )
         
         # ছোট্ট বিরতি (টেলিগ্রাম লিমিট এড়াতে)
-        await asyncio.sleep(0.5)
+        await asyncio.sleep(0.3)
     
     await status_msg.edit_text(
         f'{emoji("✅")} <b>Broadcast Completed!</b>\n\n'
