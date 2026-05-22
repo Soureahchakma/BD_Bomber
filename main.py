@@ -25,7 +25,8 @@ from admin import (
 load_dotenv()
 
 # ================ CONFIGURATION ================
-BOT_TOKEN = "8970483234:AAEUcr6_SbfQoMC2pTwzKZ9fjYUH9GxiEXU"
+#BOT_TOKEN = "8970483234:AAEUcr6_SbfQoMC2pTwzKZ9fjYUH9GxiEXU"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 if not BOT_TOKEN:
     print("❌ BOT_TOKEN not found in environment variables!")
