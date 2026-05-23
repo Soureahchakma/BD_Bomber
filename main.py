@@ -805,7 +805,7 @@ async def start_attack(update: Update, context: ContextTypes.DEFAULT_TYPE, loop_
                 pass
             
             if i < loop_count - 1:
-                time.sleep(0.5)
+                time.sleep(1)
         
         total = total_success + total_fail
         success_rate = (total_success / total * 100) if total > 0 else 0
